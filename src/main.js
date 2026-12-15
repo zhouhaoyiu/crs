@@ -21,7 +21,6 @@ Vue.http.options.emulateJSON = true;
 if (module.hot) {
   module.hot.accept();
 }
-/* eslint-disable no-new */
 new Vue({
   store,
   router,

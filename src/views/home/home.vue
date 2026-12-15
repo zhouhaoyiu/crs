@@ -40,6 +40,7 @@ import sideBar from "../../components/sideBar";
 import { setCookie, getCookie, delCookie } from "../../assets/js/cookie.js";
 
 export default {
+  name: 'HomeView',
   data() {
     return {
       name: "",
