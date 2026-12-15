@@ -294,6 +294,7 @@ span:hover {
 <script>
 import { setCookie, getCookie } from "../../assets/js/cookie.js";
 export default {
+  name: 'LoginView',
   data() {
     return {
       username: "",
